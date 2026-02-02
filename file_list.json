@@ -1,0 +1,9 @@
+[
+"bank_transactions_raw.json",
+"credit_bureau_raw.json",
+"customer_financials_raw.json",
+"customer_master_raw.json",
+"existing_loans_raw.json",
+"loan_application_raw.json",
+"loan_decision_history_raw.json"
+]
